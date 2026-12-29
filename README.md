@@ -12,8 +12,3 @@ Sou bacharel em Ciência da Computação e desenvolvedor Back-End com foco em Py
 
 - HTML5
 - CSS3
-
-## 📬 Contato
-
-- [GitHub](https://github.com/Phpo10)
-- [LinkedIn](https://www.linkedin.com/in/phpo/)
